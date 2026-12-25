@@ -1,0 +1,1 @@
+var e={to:`Sofiia`,from:`Andrii`,name:`Андрій`,telegram:``,midnight:`Happy New Year, Sofiia.`,words:[`All those free treadmills.`,`You picked the one next to mine.`,`I’m so glad I stayed one more minute.`],question:`So… why that treadmill?`};export{e as t};

@@ -1,0 +1,1 @@
+export{t as language,n as notice,r as offset,i as onCall}from"./notice-k-8TucES.js";
